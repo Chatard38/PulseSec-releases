@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "tag": "v1.0.5",
-  "buildNumber": 5,
-  "publishedAt": "2026-12-26T00:29:31Z",
-  "apkUrl": "https://github.com/Chatard38/PulseSec-releases/releases/download/v1.0.5/PulseSec-1.0.5.apk",
-  "sha256": "84b8197f604a50b2671fd8826adb4436c7888370187e4c7dffad5fc73a2078a7"
+  "version": "1.0.6",
+  "tag": "v1.0.6",
+  "buildNumber": 6,
+  "publishedAt": "2026-12-26T00:40:19Z",
+  "apkUrl": "https://github.com/Chatard38/PulseSec-releases/releases/download/v1.0.6/PulseSec-1.0.6.apk",
+  "sha256": "a00bbd862bd7728bf444e56c44e08d678b7fb9ef4ab348d1929faad7619f7818"
 }
